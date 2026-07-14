@@ -1,0 +1,22 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#115E59"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <g fill="#FFFFFF">
+    <!-- pediment -->
+    <path d="M256 128 L372 196 L140 196 Z"/>
+    <!-- architrave -->
+    <rect x="140" y="206" width="232" height="22" rx="6"/>
+    <!-- columns -->
+    <rect x="158" y="240" width="30" height="112" rx="6"/>
+    <rect x="213" y="240" width="30" height="112" rx="6"/>
+    <rect x="269" y="240" width="30" height="112" rx="6"/>
+    <rect x="324" y="240" width="30" height="112" rx="6"/>
+    <!-- base -->
+    <rect x="132" y="362" width="248" height="24" rx="8"/>
+  </g>
+</svg>

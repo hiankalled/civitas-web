@@ -1,0 +1,29 @@
+CIVITAS TECH — Site de apresentação dos produtos
+=================================================
+
+COMO ABRIR
+- Dê dois cliques em "index.html". Abre no navegador, funciona offline.
+- Clique nos produtos para navegar entre as páginas.
+- Todas as páginas são autossuficientes (não precisam de internet nem de
+  arquivos externos).
+
+O QUE TEM AQUI
+- index.html ............ página principal (Civitas Tech + os 6 produtos)
+- legistrack.html ....... Gestão de câmaras
+- coleta-inteligente.html Coleta urbana
+- cidadereporta.html .... Zeladoria urbana
+- rede-acolhe.html ...... Proteção à mulher
+- edutrack.html ......... Educação municipal
+- saudetrack.html ....... Saúde pública (com matriz de conformidade do Edital PE 05/2026)
+- icones/ ............... os ícones dos produtos em SVG (para reuso)
+
+PARA COMPARTILHAR COM UM LINK (opcional)
+- Acesse https://app.netlify.com/drop e arraste a pasta inteira.
+  Em segundos você recebe um link público para enviar aos amigos.
+
+DOCKER / EASYPANEL
+- Dockerfile + nginx.conf servem o site estático na porta 80.
+- Local: docker compose up --build  →  http://localhost:8080
+- EasyPanel: App Docker, source = este repo, Dockerfile path = Dockerfile, Port = 80.
+
+Telas dos apps são ilustrativas, com dados fictícios.

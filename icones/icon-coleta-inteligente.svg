@@ -1,0 +1,27 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <g fill="#FFFFFF">
+    <!-- truck body -->
+    <rect x="132" y="212" width="150" height="96" rx="14"/>
+    <!-- truck cab -->
+    <path d="M282 244 L338 244 L380 288 L380 308 L282 308 Z"/>
+    <!-- wheels -->
+    <circle cx="196" cy="330" r="30"/>
+    <circle cx="344" cy="330" r="30"/>
+  </g>
+  <g fill="#16A34A">
+    <circle cx="196" cy="330" r="12"/>
+    <circle cx="344" cy="330" r="12"/>
+  </g>
+  <!-- recycle arrows on body -->
+  <g fill="none" stroke="#16A34A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M182 250 L200 232 L218 250"/>
+    <path d="M200 232 L200 288"/>
+  </g>
+</svg>

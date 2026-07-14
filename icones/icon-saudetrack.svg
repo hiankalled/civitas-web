@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB7185"/>
+      <stop offset="1" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <!-- heart -->
+  <path fill="#FFFFFF" d="M256 372
+      c-70 -46 -120 -92 -120 -152
+      a62 62 0 0 1 120 -22
+      a62 62 0 0 1 120 22
+      c0 60 -50 106 -120 152 z"/>
+  <!-- ECG pulse line -->
+  <polyline fill="none" stroke="#E11D48" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"
+      points="158,244 206,244 228,206 258,292 288,232 306,244 356,244"/>
+</svg>

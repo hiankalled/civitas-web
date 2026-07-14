@@ -1,0 +1,8 @@
+.git
+.gitignore
+LEIA-ME.txt
+README.md
+docker-compose.yml
+*.md
+.DS_Store
+**/.DS_Store

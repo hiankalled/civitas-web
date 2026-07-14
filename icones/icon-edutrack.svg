@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <g fill="#FFFFFF">
+    <!-- mortarboard -->
+    <path d="M256 152 L392 212 L256 272 L120 212 Z"/>
+    <!-- cap head -->
+    <path d="M188 244 L188 300 C188 300 212 328 256 328 C300 328 324 300 324 300 L324 244 L256 272 Z"/>
+  </g>
+  <!-- tassel -->
+  <g stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round">
+    <path d="M392 212 L392 300"/>
+  </g>
+  <circle cx="392" cy="312" r="15" fill="#FFFFFF"/>
+</svg>

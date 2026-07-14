@@ -1,0 +1,28 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <g fill="#FFFFFF">
+    <!-- central hub -->
+    <circle cx="256" cy="256" r="40"/>
+    <!-- satellite nodes (ecosystem) -->
+    <circle cx="256" cy="140" r="26"/>
+    <circle cx="356" cy="198" r="26"/>
+    <circle cx="356" cy="314" r="26"/>
+    <circle cx="256" cy="372" r="26"/>
+    <circle cx="156" cy="314" r="26"/>
+    <circle cx="156" cy="198" r="26"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.85">
+    <line x1="256" y1="256" x2="256" y2="140"/>
+    <line x1="256" y1="256" x2="356" y2="198"/>
+    <line x1="256" y1="256" x2="356" y2="314"/>
+    <line x1="256" y1="256" x2="256" y2="372"/>
+    <line x1="256" y1="256" x2="156" y2="314"/>
+    <line x1="256" y1="256" x2="156" y2="198"/>
+  </g>
+</svg>
